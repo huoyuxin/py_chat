@@ -1,0 +1,12 @@
+{
+  "name": "py-chat",
+  "version": "1.0.0",
+  "description": "Python FastAPI project for Vercel",
+  "scripts": {
+    "dev": "bash -c 'source venv/bin/activate && python -m uvicorn api.index:app --reload'",
+    "start": "bash -c 'source venv/bin/activate && python -m uvicorn api.index:app --host 0.0.0.0 --port 8000'"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

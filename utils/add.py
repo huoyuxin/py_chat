@@ -1,0 +1,13 @@
+def add(a, b):
+    """
+    返回两个数的和
+    
+    Args:
+        a: 第一个数
+        b: 第二个数
+    
+    Returns:
+        两个数的和
+    """
+    return a + b
+
